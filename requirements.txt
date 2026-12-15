@@ -1,2 +1,2 @@
-streamlit>=1.50,<2
+streamlit>=1.55,<2
 mysql-connector-python>=9.2,<10
